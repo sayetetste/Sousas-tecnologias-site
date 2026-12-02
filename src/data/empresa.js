@@ -39,7 +39,7 @@ export const empresa = {
       nome: "Sayete do Nascimento Alves Sousa",
       cargo: "CEO e Design Visual",
       foto: "/images/sayete.png",
-      alt: "Foto de sayete do Nascimento Alves Sousa ",
+      alt: "Foto de Sayete do Nascimento Alves Sousa ",
       descricao: "Criativa e responsável pela identidade visual da empresa, buscando transmitir inovação e profissionalismo em cada projeto."
     },
     {
@@ -58,7 +58,7 @@ export const empresa = {
     },
     {
 
-      nome: "Luiz fernando Evans",
+      nome: "Luiz Fernando Evans",
       cargo: "Analista de Dados",
       foto: "/images/america.png",
       alt: "Foto de Luiz fernando Evans",
