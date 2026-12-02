@@ -22,12 +22,12 @@ export const empresa = {
     }
   ],
   publicoAlvo:
-    "Micro,Pequenas e médias empresas, empreendedores e pessoas que precisam de sites ou plataformas digitais para divulgar seus negócios, serviços ou projetos.",
+    "Micro, Pequenas e médias empresas, empreendedores e pessoas que precisam de sites ou plataformas digitais para divulgar seus negócios, serviços ou projetos.",
   contato: {
     email: "contato@sousastecnologias.com.br",
     telefone: "(86) 4002-8922",
     endereco: {
-      logradouro: "Rua do desencanto",
+      logradouro: "Rua do Desencanto",
       complemento: " nº 404",
       bairro: "Centro",
       cidadeEstado: "Piripiri, PI",
